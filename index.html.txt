@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>TS Club Россия — официальный сайт</title>
+  <meta name="description" content="Официальная платформа TS Club для участников и партнёров из России. Все услуги адаптированы для России.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {margin:0;font-family:Arial,sans-serif;color:#333;}
+    a {text-decoration:none;color:#fff;}
+    header {display:flex;justify-content:space-between;align-items:center;padding:20px;background:#fff;position:fixed;width:100%;top:0;box-shadow:0 2px 5px rgba(0,0,0,0.1);z-index:100;}
+    header .logo {font-weight:bold;font-size:24px;color:#000;}
+    header .btn {padding:10px 20px;background:#007BFF;border-radius:5px;}
+    .hero {height:100vh;background:linear-gradient(135deg,#0066cc,#3399ff);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#fff;padding:0 20px;}
+    .hero h1 {font-size:48px;margin-bottom:20px;}
+    .hero p {font-size:20px;margin-bottom:30px;}
+    .features {display:flex;flex-wrap:wrap;justify-content:center;padding:80px 20px;background:#f5f5f5;}
+    .feature {flex:1 1 250px;margin:20px;padding:20px;background:#fff;border-radius:10px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,0.1);}
+    .feature h3 {margin-bottom:10px;}
+    .info-block {display:flex;flex-wrap:wrap;justify-content:center;align-items:center;padding:80px 20px;}
+    .info-block img {max-width:400px;width:100%;margin:20px;}
+    .info-block div {max-width:500px;margin:20px;}
+    footer {background:#222;color:#fff;padding:40px 20px;text-align:center;}
+  </style>
+</head>
+<body>
+
+<!-- Шапка -->
+<header>
+  <div class="logo">TS Club Россия</div>
+  <a href="https://t.me/твойник" class="btn">Перейти в Telegram</a>
+</header>
+
+<!-- Главный экран -->
+<section class="hero">
+  <h1>Добро пожаловать в TS Club Россия</h1>
+  <p>Официальная платформа для участников и партнёров из России. Все услуги адаптированы для РФ.</p>
+  <a href="https://t.me/твойник" class="btn">Перейти в Telegram</a>
+</section>
+
+<!-- Преимущества -->
+<section class="features">
+  <div class="feature">
+    <h3>Быстрое подключение</h3>
+    <p>Регистрация за 1 минуту</p>
+  </div>
+  <div class="feature">
+    <h3>Доступ из России</h3>
+    <p>Работает на территории РФ, поддерживаются российские сервисы</p>
+  </div>
+  <div class="feature">
+    <h3>Надёжная система</h3>
+    <p>Все данные защищены, конфиденциальность гарантирована</p>
+  </div>
+  <div class="feature">
+    <h3>Поддержка 24/7</h3>
+    <p>Наши специалисты всегда на связи для решения вопросов</p>
+  </div>
+</section>
+
+<!-- Информационный блок -->
+<section class="info-block">
+  <div>
+    <h2>Присоединяйтесь к TS Club уже сегодня</h2>
+    <p>Наш проект объединяет участников и партнёров по всей России. Мы обеспечиваем удобный доступ, честные условия и простую регистрацию. Все процессы адаптированы под российское законодательство: документы, проверка через ГИБДД и другие российские сервисы.</p>
+    <a href="https://t.me/твойник" class="btn">Присоединиться</a>
+  </div>
+  <img src="https://via.placeholder.com/400x300.png?text=Изображение+TS+Club" alt="TS Club">
+</section>
+
+<!-- Подвал -->
+<footer>
+  © 2025 TS Club Россия<br>
+  Telegram: @твойник<br>
+  Все права защищены
+</footer>
+
+</body>
+</html>
